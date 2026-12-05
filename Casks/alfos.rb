@@ -1,6 +1,6 @@
 cask "alfos" do
-  version "0.4.0"
-  sha256 "583e821fb5df217fbaf6bd7aed15daabb1fc5a017c8482602eec0b3f95040d85"
+  version "0.4.1"
+  sha256 "3f3f59d2324e740eb0763828157e89ad09f43e4f1fc93e6eebc09e8fb8468558"
 
   url "https://github.com/alamparelli/alfos/releases/download/v#{version}/Alfos-#{version}.dmg"
   name "Alfos"
