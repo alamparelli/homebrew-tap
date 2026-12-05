@@ -12,4 +12,4 @@ The app updates itself through Sparkle, so you do not need `brew upgrade` for it
 
 ## Uninstall
 
-`brew uninstall --cask alfos` runs `alfos uninstall` first, which removes its LaunchAgents and MCP wiring. Adding `--zap` also deletes `~/alfos`.
+To remove Alfos completely, first run `alfos uninstall` (removes its LaunchAgents and the MCP wiring it added to your agent clients), then `brew uninstall --cask alfos`. `brew uninstall --zap --cask alfos` also deletes `~/alfos` and the app's caches and preferences.

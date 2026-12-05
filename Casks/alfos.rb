@@ -4,24 +4,19 @@ cask "alfos" do
 
   url "https://github.com/alamparelli/alfos/releases/download/v#{version}/Alfos-#{version}.dmg"
   name "Alfos"
-  desc "Scheduled AI agent jobs on Mac apps, with approval for irreversible actions"
+  desc "Scheduled AI agent jobs on your apps, with approval for irreversible actions"
   homepage "https://alfos.ai/"
 
   livecheck do
     url "https://github.com/alamparelli/alfos/releases/latest/download/appcast.xml"
-    strategy :sparkle
+    strategy :sparkle, &:short_version
   end
 
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Alfos.app"
   binary "#{appdir}/Alfos.app/Contents/Helpers/alfos"
-
-  uninstall script: {
-    executable: "#{appdir}/Alfos.app/Contents/Helpers/alfos",
-    args:       ["uninstall", "--yes"],
-  }
 
   zap trash: [
     "~/alfos",
